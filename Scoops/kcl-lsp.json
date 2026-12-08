@@ -6,7 +6,7 @@
             "bin": [
                 "kcl-language-server.exe"
             ],
-            "hash": "70e626a74c20bfacbad3fa87983f82f78f1fdab82986e9ad42ae74955eee3bee"
+            "hash": "685e00c4aaec2958b6b251d4ed7fb1d7d0a60700c5bdfe7b2cdd573f39d32de7"
         }
     },
     "homepage": "https://github.com/kcl-lang/kcl",
