@@ -1,12 +1,12 @@
 {
-    "version": "0.13.3",
+    "version": "0.13.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kcl-lang/kcl/releases/download/v0.13.3/kcl-language-server-v0.13.3-windows-amd64.zip",
+            "url": "https://github.com/kcl-lang/kcl/releases/download/v0.13.4/kcl-language-server-v0.13.4-windows-amd64.zip",
             "bin": [
                 "kcl-language-server.exe"
             ],
-            "hash": "a74a257fbf67502a2a1da5cab39597f89031409355a96b9bf111eeb1401ffbb8"
+            "hash": "70e626a74c20bfacbad3fa87983f82f78f1fdab82986e9ad42ae74955eee3bee"
         }
     },
     "homepage": "https://github.com/kcl-lang/kcl",
